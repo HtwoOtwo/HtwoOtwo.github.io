@@ -11,6 +11,16 @@ aside: false
 
 <ul class="gz-index">
   <li>
+    <span class="gz-date">2026-12-17</span>
+    <div class="gz-entry-body">
+      <div class="gz-entry-head">
+        <a class="gz-entry-title" href="/posts/post-training-agent/domain-post-training">当一个垂类模型上线之后：关于后训练与模型可维护性的思考</a>
+        <span class="gz-tag">后训练</span>
+      </div>
+      <span class="gz-entry-note">全参 SFT 与 LoRA 的能力取舍、固定指令下的训练信号、错例修复的作用范围，以及参数、规则与案例库的更新周期。</span>
+    </div>
+  </li>
+  <li>
     <span class="gz-date">2026-12-06</span>
     <div class="gz-entry-body">
       <div class="gz-entry-head">
